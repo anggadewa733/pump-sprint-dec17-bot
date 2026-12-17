@@ -11,7 +11,7 @@ is a volatility-regime filter on top of selective momentum: a coin needs
 1.3x–3.0x its first print and near its peak — and its recent price steps
 must be orderly (mean absolute step ≤7%, no step above 20%, no chasing a
 vertical last print), so entries stop whipsawing through the stop-loss.
-Strict sizing at 0.20–0.35 SOL scaled by reserves, at most 5 open
+Strict sizing at 0.25–0.45 SOL scaled by reserves, at most 5 open
 positions, each mint tried once ever (no re-entry churn after a stop),
 mechanical +70% take-profit / −22% hard stop / trailing stop / time-cap
 exits, a drawdown guard, paced 0.015 SOL scout round trips across 26

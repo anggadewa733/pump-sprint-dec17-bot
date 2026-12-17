@@ -22,7 +22,7 @@ it:
   recent step not a vertical chase print above 12%. A coin that only
   moves in 30% jumps is a coin whose stop-loss is a coin flip.
 
-Sizing is deliberately strict: 0.20-0.35 SOL scaled by reserves, never
+Sizing is deliberately strict: 0.25-0.45 SOL scaled by reserves, never
 above the harness cap, at most 2 new main buys per batch, each mint
 tried once ever -- a stopped-out mint is never re-entered, so there is
 no revenge churn on the same token. Exits are mechanical: +70%
@@ -185,10 +185,10 @@ def equity(state):
 def stake_for(reserve):
     """Bigger proven coins earn a bigger ticket; the size cap still binds."""
     if reserve >= 50 * SOL:
-        return 350_000_000
+        return 450_000_000
     if reserve >= 35 * SOL:
-        return 280_000_000
-    return 200_000_000
+        return 350_000_000
+    return 250_000_000
 
 
 def exits(state, elapsed, pending_mints):
